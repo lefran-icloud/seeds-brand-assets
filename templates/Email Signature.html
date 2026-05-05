@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Seeds — Email Signature</title>
+<link rel="stylesheet" href="../brand/brandbook.css">
+<style>
+  body { padding: 48px 32px; background: var(--neutral-100); }
+  h1 { text-align: center; margin-bottom: 16px; }
+  .sub { text-align: center; color: var(--neutral-500); margin-bottom: 64px; font-family: var(--font-mono); font-size: 13px; }
+  .stage { max-width: 700px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px; }
+  .signature-card {
+    background: white; border-radius: 12px;
+    padding: 32px; box-shadow: var(--shadow-md);
+  }
+  .label { font-family: var(--font-mono); font-size: 11px; color: var(--neutral-500); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 16px; }
+  /* Sig A */
+  .sig-a { display: flex; align-items: center; gap: 20px; padding: 16px 0; }
+  .sig-a img { height: 72px; width: auto; }
+  .sig-a .divider { width: 2px; align-self: stretch; background: var(--turquoise-300); margin: 4px 0; }
+  .sig-a .info { font-family: var(--font-body); font-size: 14px; color: var(--neutral-600); line-height: 1.5; }
+  .sig-a .info b { font-family: var(--font-display); font-weight: 700; color: var(--indigo-900); font-size: 16px; display: block; }
+  .sig-a .info .role { color: var(--neutral-500); margin-bottom: 6px; }
+  .sig-a .info a { color: var(--indigo-600); text-decoration: none; }
+  /* Sig B - compact */
+  .sig-b { font-family: var(--font-body); font-size: 14px; color: var(--neutral-700); line-height: 1.6; padding: 16px 0; }
+  .sig-b b { font-family: var(--font-display); font-weight: 700; color: var(--indigo-900); }
+  .sig-b .role { color: var(--turquoise-600); font-weight: 600; }
+  .sig-b .brand-line { display: flex; align-items: center; gap: 8px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--neutral-100); }
+  .sig-b .brand-line img { height: 28px; width: auto; }
+  .sig-b .brand-line span { font-family: var(--font-mono); font-size: 12px; color: var(--neutral-500); letter-spacing: 0.06em; }
+</style>
+</head>
+<body>
+  <h1>Assinatura de E-mail</h1>
+  <p class="sub">HTML responsivo · pronto para Gmail, Outlook, Apple Mail</p>
+
+  <div class="stage">
+    <div class="signature-card">
+      <div class="label">VARIANTE A · Completa</div>
+      <div class="sig-a">
+        <img src="../brand/logo-full-onlight.png" alt="Seeds">
+        <div class="divider"></div>
+        <div class="info">
+          <b>Maria Silva</b>
+          <div class="role">Community Lead · Seeds</div>
+          <a href="mailto:maria@seedsonearth.com">maria@seedsonearth.com</a><br>
+          +55 11 9 9999 9999 · <a href="https://seedsonearth.com">seedsonearth.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="signature-card">
+      <div class="label">VARIANTE B · Compacta</div>
+      <div class="sig-b">
+        <b>Maria Silva</b><br>
+        <span class="role">Community Lead</span><br>
+        maria@seedsonearth.com · +55 11 9 9999 9999
+        <div class="brand-line">
+          <img src="../brand/logo-full-onlight.png" alt="">
+          <span>SEEDS · ON EARTH</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

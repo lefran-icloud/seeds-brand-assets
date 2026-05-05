@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Seeds — Mockups</title>
+<link rel="stylesheet" href="../brand/brandbook.css">
+<style>
+  body { padding: 48px 32px; background: var(--neutral-100); }
+  h1 { text-align: center; margin-bottom: 16px; }
+  .sub { text-align: center; color: var(--neutral-500); margin-bottom: 48px; font-family: var(--font-mono); font-size: 13px; }
+  .grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .mockup-card {
+    background: white; border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+  }
+  .mockup-stage {
+    aspect-ratio: 4/3;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .mockup-info { padding: 24px; }
+  .mockup-info .label { font-family: var(--font-mono); font-size: 11px; color: var(--neutral-500); letter-spacing: 0.08em; text-transform: uppercase; }
+  .mockup-info h4 { margin-top: 8px; }
+
+  /* Tee shirt */
+  .tee-stage { background: linear-gradient(180deg, var(--neutral-50) 0%, var(--neutral-100) 100%); }
+  .tee {
+    width: 280px; height: 320px;
+    background: var(--indigo-600);
+    position: relative;
+    clip-path: polygon(20% 8%, 35% 0%, 65% 0%, 80% 8%, 100% 22%, 92% 30%, 80% 22%, 80% 100%, 20% 100%, 20% 22%, 8% 30%, 0% 22%);
+    display: flex; align-items: center; justify-content: center;
+    padding-top: 32px;
+    box-shadow: 0 24px 48px rgba(20,19,58,0.2);
+  }
+  .tee img { width: 50%; }
+
+  /* Mug */
+  .mug-stage { background: linear-gradient(180deg, var(--turquoise-50) 0%, var(--neutral-100) 100%); }
+  .mug-wrap { display: flex; align-items: flex-end; gap: 4px; }
+  .mug {
+    width: 200px; height: 220px;
+    background: white;
+    border-radius: 12px 12px 16px 16px;
+    box-shadow: 0 24px 48px rgba(20,19,58,0.15), inset -8px 0 16px rgba(0,0,0,0.05);
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .mug-handle {
+    width: 50px; height: 100px;
+    border: 14px solid white;
+    border-radius: 0 50% 50% 0;
+    border-left: 0;
+    margin-bottom: 30px; margin-left: -8px;
+    box-shadow: 4px 0 8px rgba(0,0,0,0.05);
+  }
+  .mug img { width: 60%; }
+
+  /* Tote bag */
+  .tote-stage { background: var(--indigo-50); }
+  .tote {
+    width: 260px; height: 280px;
+    background: white;
+    border-radius: 4px 4px 12px 12px;
+    position: relative;
+    box-shadow: 0 24px 48px rgba(20,19,58,0.15);
+    display: flex; align-items: center; justify-content: center;
+    padding-top: 40px;
+  }
+  .tote::before, .tote::after {
+    content: ""; position: absolute; top: -50px;
+    width: 12px; height: 80px; background: white;
+    border-radius: 6px;
+  }
+  .tote::before { left: 60px; transform: rotate(-8deg); }
+  .tote::after { right: 60px; transform: rotate(8deg); }
+  .tote img { width: 60%; }
+
+  /* Sticker */
+  .sticker-stage { background: var(--neutral-100); }
+  .sticker {
+    width: 220px; height: 220px;
+    background: var(--turquoise-300);
+    border-radius: 50%;
+    box-shadow: 0 16px 32px rgba(20,19,58,0.15);
+    display: flex; align-items: center; justify-content: center;
+    transform: rotate(-8deg);
+    border: 8px solid white;
+  }
+  .sticker img { width: 60%; }
+</style>
+</head>
+<body>
+  <h1>Mockups · Aplicação em merch</h1>
+  <p class="sub">Camiseta · Caneca · Totebag · Adesivo</p>
+
+  <div class="grid">
+    <div class="mockup-card">
+      <div class="mockup-stage tee-stage">
+        <div class="tee"><img src="../brand/symbol-turquoise.png"></div>
+      </div>
+      <div class="mockup-info">
+        <div class="label">Apparel</div>
+        <h4>Camiseta · Indigo</h4>
+        <p style="margin-top:8px;">Símbolo turquesa no peito esquerdo ou centralizado.</p>
+      </div>
+    </div>
+
+    <div class="mockup-card">
+      <div class="mockup-stage mug-stage">
+        <div class="mug-wrap">
+          <div class="mug"><img src="../brand/symbol-indigo.png"></div>
+          <div class="mug-handle"></div>
+        </div>
+      </div>
+      <div class="mockup-info">
+        <div class="label">Drinkware</div>
+        <h4>Caneca branca</h4>
+        <p style="margin-top:8px;">Símbolo índigo, fundo branco. Aplicação 1 cor.</p>
+      </div>
+    </div>
+
+    <div class="mockup-card">
+      <div class="mockup-stage tote-stage">
+        <div class="tote"><img src="../brand/symbol-indigo.png"></div>
+      </div>
+      <div class="mockup-info">
+        <div class="label">Bag</div>
+        <h4>Tote bag · Algodão cru</h4>
+        <p style="margin-top:8px;">Estampa única em índigo. Tagline opcional no verso.</p>
+      </div>
+    </div>
+
+    <div class="mockup-card">
+      <div class="mockup-stage sticker-stage">
+        <div class="sticker"><img src="../brand/symbol-indigo.png"></div>
+      </div>
+      <div class="mockup-info">
+        <div class="label">Stationery</div>
+        <h4>Adesivo redondo · 6 cm</h4>
+        <p style="margin-top:8px;">Turquesa com símbolo índigo. Borda branca para destaque.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

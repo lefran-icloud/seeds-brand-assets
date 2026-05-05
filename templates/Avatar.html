@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Seeds — Avatar / Profile Picture</title>
+<link rel="stylesheet" href="../brand/brandbook.css">
+<style>
+  body { padding: 64px 32px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; max-width: 1100px; margin: 0 auto; }
+  .avatar-card {
+    background: white; border-radius: var(--radius-lg);
+    padding: 32px; text-align: center;
+    box-shadow: var(--shadow-sm);
+  }
+  .avatar {
+    border-radius: 50%; overflow: hidden;
+    margin: 0 auto 16px;
+    background: var(--indigo-600);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .avatar img { width: 60%; height: 60%; object-fit: contain; }
+  .avatar.full-logo img { width: 80%; height: auto; }
+  .avatar-label { font-family: var(--font-mono); font-size: 11px; color: var(--neutral-500); letter-spacing: 0.06em; text-transform: uppercase; }
+  .avatar-name { font-family: var(--font-display); font-weight: 700; color: var(--indigo-900); margin-top: 4px; }
+  h1 { text-align: center; margin-bottom: 48px; }
+  .download-bar { text-align: center; margin-top: 48px; font-family: var(--font-mono); font-size: 12px; color: var(--neutral-500); }
+</style>
+</head>
+<body>
+  <h1>Avatar / Profile Picture</h1>
+  <p style="text-align:center; color:var(--neutral-500); font-family:var(--font-mono); font-size:12px; letter-spacing:0.06em; text-transform:uppercase; margin: -32px 0 48px;">Símbolo (foto de perfil pequena) · Logo completo (banner / capa)</p>
+  <div class="grid">
+    <div class="avatar-card">
+      <div class="avatar" style="width: 280px; height: 280px;"><img src="../brand/symbol-turquoise.png"></div>
+      <div class="avatar-name">Indigo · Turquesa</div>
+      <div class="avatar-label">PRIMÁRIO · 1024×1024</div>
+    </div>
+    <div class="avatar-card">
+      <div class="avatar" style="width: 280px; height: 280px; background: white; border: 2px solid var(--neutral-100);"><img src="../brand/symbol-indigo.png"></div>
+      <div class="avatar-name">Branco · Índigo</div>
+      <div class="avatar-label">SECUNDÁRIO · 1024×1024</div>
+    </div>
+    <div class="avatar-card">
+      <div class="avatar" style="width: 280px; height: 280px; background: var(--turquoise-300);"><img src="../brand/symbol-indigo.png"></div>
+      <div class="avatar-name">Turquesa · Índigo</div>
+      <div class="avatar-label">ALTERNATIVO · 1024×1024</div>
+    </div>
+  </div>
+  <h3 style="text-align:center; margin: 64px 0 24px; font-family: var(--font-display); color: var(--indigo-900);">Logo completo (símbolo + "seeds")</h3>
+  <p style="text-align:center; color:var(--neutral-500); font-family:var(--font-mono); font-size:11px; letter-spacing:0.06em; text-transform:uppercase; margin-bottom: 32px;">Para usos com mais espaço — banners, perfis grandes, splash</p>
+  <div class="grid">
+    <div class="avatar-card">
+      <div class="avatar full-logo" style="width: 280px; height: 280px; background: var(--indigo-600); border-radius: var(--radius-lg);"><img src="../brand/logo-full-transparent.png"></div>
+      <div class="avatar-name">Indigo (oficial)</div>
+      <div class="avatar-label">LOGO COMPLETO · QUADRADO</div>
+    </div>
+    <div class="avatar-card">
+      <div class="avatar full-logo" style="width: 280px; height: 280px; background: white; border: 2px solid var(--neutral-100); border-radius: var(--radius-lg);"><img src="../brand/logo-full-onlight.png"></div>
+      <div class="avatar-name">Branco</div>
+      <div class="avatar-label">LOGO COMPLETO · QUADRADO</div>
+    </div>
+    <div class="avatar-card">
+      <div class="avatar full-logo" style="width: 280px; height: 280px; background: var(--turquoise-300); border-radius: var(--radius-lg);"><img src="../brand/logo-full-onlight.png"></div>
+      <div class="avatar-name">Turquesa</div>
+      <div class="avatar-label">LOGO COMPLETO · QUADRADO</div>
+    </div>
+  </div>
+
+  <div class="download-bar" style="margin-top: 48px;">PNGs em <code style="background:var(--neutral-100); padding:2px 8px; border-radius:4px;">/exports/avatars/</code> · <code style="background:var(--neutral-100); padding:2px 8px; border-radius:4px;">/exports/logo/</code></div>
+</body>
+</html>

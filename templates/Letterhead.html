@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Seeds — Letterhead A4</title>
+<link rel="stylesheet" href="../brand/brandbook.css">
+<style>
+  body { padding: 48px 32px; background: var(--neutral-100); }
+  h1 { text-align: center; margin-bottom: 16px; }
+  .sub { text-align: center; color: var(--neutral-500); margin-bottom: 64px; font-family: var(--font-mono); font-size: 13px; }
+  .a4 {
+    width: 595px; aspect-ratio: 1 / 1.41;
+    background: white; margin: 0 auto;
+    box-shadow: var(--shadow-lg);
+    padding: 56px 64px;
+    display: flex; flex-direction: column;
+    position: relative;
+    font-family: var(--font-body); color: var(--neutral-700);
+    font-size: 13px; line-height: 1.6;
+  }
+  .a4 .header { display: flex; align-items: center; justify-content: space-between; padding-bottom: 24px; border-bottom: 2px solid var(--turquoise-300); }
+  .a4 .header img { height: 56px; width: auto; }
+  .a4 .header .meta { font-family: var(--font-mono); font-size: 10px; color: var(--neutral-500); letter-spacing: 0.06em; text-align: right; }
+  .a4 .body { flex: 1; padding: 40px 0; }
+  .a4 h2 { font-size: 24px; color: var(--indigo-900); margin-bottom: 16px; }
+  .a4 p { margin-bottom: 12px; color: var(--neutral-700); font-size: 13px; }
+  .a4 .footer {
+    border-top: 1px solid var(--neutral-100);
+    padding-top: 16px;
+    display: flex; justify-content: space-between;
+    font-family: var(--font-mono); font-size: 10px;
+    color: var(--neutral-500); letter-spacing: 0.04em;
+  }
+  .a4::after {
+    content: ""; position: absolute;
+    bottom: 80px; right: -40px;
+    width: 240px; height: 240px;
+    border-radius: 50%;
+    border: 1px solid var(--turquoise-200);
+    opacity: 0.5;
+  }
+</style>
+</head>
+<body>
+  <h1>Papel Timbrado A4</h1>
+  <p class="sub">210 × 297 mm · cartas, propostas, comunicados</p>
+
+  <div class="a4">
+    <div class="header">
+      <img src="../brand/logo-full-onlight.png" alt="seeds">
+      <div class="meta">São Paulo · 5 de maio de 2026<br>Ref: SE-2026-0042</div>
+    </div>
+    <div class="body">
+      <h2>Carta de boas-vindas</h2>
+      <p><b>Olá, novo seed.</b></p>
+      <p>É com muita alegria que damos as boas-vindas à comunidade Seeds. Você acabou de se juntar a uma rede global de pessoas que acreditam que boas ideias precisam de boas conexões para crescer.</p>
+      <p>Nos próximos dias, você vai receber acesso aos nossos espaços de conversa, ao calendário de encontros e ao diretório de membros — onde poderá encontrar pessoas com interesses, propósitos e desafios próximos aos seus.</p>
+      <p>Se precisar de qualquer coisa, escreva para hello@seedsonearth.com. Estamos aqui.</p>
+      <p style="margin-top:24px;">Abraço,<br><b>Equipe Seeds</b></p>
+    </div>
+    <div class="footer">
+      <span>seedsonearth.com</span>
+      <span>hello@seedsonearth.com</span>
+      <span>SEEDS · ON EARTH</span>
+    </div>
+  </div>
+</body>
+</html>

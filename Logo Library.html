@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Seeds — Logo · Biblioteca de Variações</title>
+<link rel="stylesheet" href="brand/brandbook.css">
+<style>
+  body { padding: 0; background: var(--neutral-50); }
+  .header-band { background: var(--indigo-700); color: white; padding: 64px 32px 80px; text-align: center; }
+  .header-band .eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--turquoise-300); margin-bottom: 12px; }
+  .header-band h1 { color: white; font-size: 56px; letter-spacing: -0.03em; margin-bottom: 16px; }
+  .header-band p { color: rgba(255,255,255,0.7); font-size: 17px; max-width: 600px; margin: 0 auto; }
+  .stage { max-width: 1200px; margin: -48px auto 0; padding: 0 32px 96px; }
+  .section-title { font-family: var(--font-display); font-weight: 800; color: var(--indigo-900); font-size: 28px; letter-spacing: -0.02em; margin: 64px 0 8px; }
+  .section-desc { font-size: 14px; color: var(--neutral-500); margin-bottom: 32px; max-width: 680px; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .grid.three { grid-template-columns: repeat(3, 1fr); }
+  .grid.four { grid-template-columns: repeat(4, 1fr); }
+  .asset-card {
+    background: white; border-radius: 12px; overflow: hidden;
+    box-shadow: var(--shadow-sm); transition: transform 0.15s, box-shadow 0.15s;
+    text-decoration: none; color: inherit; display: flex; flex-direction: column;
+  }
+  .asset-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+  .asset-card .preview {
+    aspect-ratio: 1/1;
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px; overflow: hidden;
+  }
+  .asset-card .preview img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .asset-card .preview.indigo { background: var(--indigo-600); }
+  .asset-card .preview.indigo-deep { background: var(--indigo-900); }
+  .asset-card .preview.turquoise { background: var(--turquoise-300); }
+  .asset-card .preview.white { background: white; border-bottom: 1px solid var(--neutral-100); }
+  .asset-card .preview.checker {
+    background-image:
+      linear-gradient(45deg, var(--neutral-100) 25%, transparent 25%),
+      linear-gradient(-45deg, var(--neutral-100) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, var(--neutral-100) 75%),
+      linear-gradient(-45deg, transparent 75%, var(--neutral-100) 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, 10px 0;
+    background-color: var(--neutral-50);
+  }
+  .asset-card .preview.banner { aspect-ratio: 3/1; }
+  .asset-card .preview.banner-4 { aspect-ratio: 4/1; }
+  .asset-card .info { padding: 16px 20px; }
+  .asset-card .info h4 { font-family: var(--font-display); font-weight: 700; font-size: 15px; color: var(--indigo-900); margin: 0 0 4px; letter-spacing: -0.01em; }
+  .asset-card .info .file { font-family: var(--font-mono); font-size: 11px; color: var(--neutral-500); }
+  .asset-card .info .meta { font-family: var(--font-mono); font-size: 10px; color: var(--neutral-400); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 6px; }
+  .nav-back { display: inline-flex; align-items: center; gap: 8px; color: var(--turquoise-300); font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; margin-bottom: 32px; }
+  .nav-back:hover { color: white; }
+  .group-tag { display:inline-block; font-family: var(--font-mono); font-size: 10px; color: var(--turquoise-700); background: var(--turquoise-100); padding: 4px 10px; border-radius: 999px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 12px; }
+</style>
+</head>
+<body>
+
+<div class="header-band">
+  <a href="Seeds Identity.html" class="nav-back">← Voltar ao Identity</a>
+  <div class="eyebrow">Asset Library</div>
+  <h1>Logo · todas as variações</h1>
+  <p>Cada arquivo está pronto para download. Clique para abrir em nova aba e salvar.</p>
+</div>
+
+<div class="stage">
+
+  <!-- LOGO PRINCIPAL -->
+  <div class="group-tag">01 · Logo principal</div>
+  <h2 class="section-title">Logo completo (símbolo + "seeds")</h2>
+  <p class="section-desc">A marca oficial. Sempre use símbolo e wordmark juntos como uma unidade. Use a versão correta de acordo com o fundo.</p>
+
+  <div class="grid four">
+    <a class="asset-card" href="exports/logo/seeds-logo-2048.png" target="_blank">
+      <div class="preview indigo"><img src="exports/logo/seeds-logo-2048.png"></div>
+      <div class="info"><h4>Indigo · 2048px</h4><div class="file">seeds-logo-2048.png</div><div class="meta">PRIMÁRIO</div></div>
+    </a>
+    <a class="asset-card" href="exports/logo/seeds-logo-1024.png" target="_blank">
+      <div class="preview indigo"><img src="exports/logo/seeds-logo-1024.png"></div>
+      <div class="info"><h4>Indigo · 1024px</h4><div class="file">seeds-logo-1024.png</div></div>
+    </a>
+    <a class="asset-card" href="exports/logo/seeds-logo-512.png" target="_blank">
+      <div class="preview indigo"><img src="exports/logo/seeds-logo-512.png"></div>
+      <div class="info"><h4>Indigo · 512px</h4><div class="file">seeds-logo-512.png</div></div>
+    </a>
+    <a class="asset-card" href="exports/logo/seeds-logo-256.png" target="_blank">
+      <div class="preview indigo"><img src="exports/logo/seeds-logo-256.png"></div>
+      <div class="info"><h4>Indigo · 256px</h4><div class="file">seeds-logo-256.png</div></div>
+    </a>
+  </div>
+
+  <h2 class="section-title">Para fundo claro / branco</h2>
+  <p class="section-desc">Quando o logo aparece sobre fundos brancos ou claros — símbolo turquesa, "seeds" em índigo.</p>
+  <div class="grid">
+    <a class="asset-card" href="exports/logo/seeds-logo-white-2048.png" target="_blank">
+      <div class="preview white"><img src="exports/logo/seeds-logo-white-2048.png"></div>
+      <div class="info"><h4>Fundo branco · 2048px</h4><div class="file">seeds-logo-white-2048.png</div></div>
+    </a>
+    <a class="asset-card" href="exports/logo/seeds-logo-white-1024.png" target="_blank">
+      <div class="preview white"><img src="exports/logo/seeds-logo-white-1024.png"></div>
+      <div class="info"><h4>Fundo branco · 1024px</h4><div class="file">seeds-logo-white-1024.png</div></div>
+    </a>
+  </div>
+
+  <h2 class="section-title">Transparente (PNG com canal alpha)</h2>
+  <p class="section-desc">Para sobrepor a fotos, gradientes ou backgrounds personalizados. Símbolo turquesa + "seeds" branco.</p>
+  <div class="grid">
+    <a class="asset-card" href="exports/logo/seeds-logo-transparent-2048.png" target="_blank">
+      <div class="preview checker"><img src="exports/logo/seeds-logo-transparent-2048.png"></div>
+      <div class="info"><h4>Transparente · 2048px</h4><div class="file">seeds-logo-transparent-2048.png</div></div>
+    </a>
+    <a class="asset-card" href="exports/logo/seeds-logo-transparent-1024.png" target="_blank">
+      <div class="preview checker"><img src="exports/logo/seeds-logo-transparent-1024.png"></div>
+      <div class="info"><h4>Transparente · 1024px</h4><div class="file">seeds-logo-transparent-1024.png</div></div>
+    </a>
+  </div>
+
+  <!-- BANNERS HORIZONTAIS -->
+  <div class="group-tag" style="margin-top: 64px;">02 · Banners horizontais</div>
+  <h2 class="section-title">Versão horizontal</h2>
+  <p class="section-desc">Para covers de redes sociais, cabeçalhos e qualquer aplicação onde a proporção horizontal funciona melhor.</p>
+  <div class="grid">
+    <a class="asset-card" href="exports/banners/banner-3x1-indigo.png" target="_blank">
+      <div class="preview banner indigo" style="padding:0;"><img src="exports/banners/banner-3x1-indigo.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Banner 3:1 · Indigo</h4><div class="file">banner-3x1-indigo.png · 2400×800</div></div>
+    </a>
+    <a class="asset-card" href="exports/banners/banner-3x1-white.png" target="_blank">
+      <div class="preview banner white" style="padding:0;"><img src="exports/banners/banner-3x1-white.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Banner 3:1 · Branco</h4><div class="file">banner-3x1-white.png · 2400×800</div></div>
+    </a>
+    <a class="asset-card" href="exports/banners/banner-3x1-turquoise.png" target="_blank">
+      <div class="preview banner turquoise" style="padding:0;"><img src="exports/banners/banner-3x1-turquoise.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Banner 3:1 · Turquesa</h4><div class="file">banner-3x1-turquoise.png · 2400×800</div></div>
+    </a>
+    <a class="asset-card" href="exports/banners/banner-4x1-indigo.png" target="_blank">
+      <div class="preview banner-4 indigo" style="padding:0;"><img src="exports/banners/banner-4x1-indigo.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Banner 4:1 · Indigo</h4><div class="file">banner-4x1-indigo.png · 3200×800</div></div>
+    </a>
+    <a class="asset-card" href="exports/banners/banner-4x1-white.png" target="_blank">
+      <div class="preview banner-4 white" style="padding:0;"><img src="exports/banners/banner-4x1-white.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Banner 4:1 · Branco</h4><div class="file">banner-4x1-white.png · 3200×800</div></div>
+    </a>
+  </div>
+
+  <!-- REDES SOCIAIS -->
+  <div class="group-tag" style="margin-top: 64px;">03 · Redes sociais</div>
+  <h2 class="section-title">Covers prontos</h2>
+  <p class="section-desc">Tamanhos exatos requeridos por cada plataforma — só fazer upload.</p>
+  <div class="grid">
+    <a class="asset-card" href="exports/social/linkedin-cover-1584x396.png" target="_blank">
+      <div class="preview banner-4 indigo" style="padding:0;"><img src="exports/social/linkedin-cover-1584x396.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>LinkedIn cover</h4><div class="file">linkedin-cover-1584x396.png · 1584×396</div></div>
+    </a>
+    <a class="asset-card" href="exports/social/twitter-header-1500x500.png" target="_blank">
+      <div class="preview banner indigo" style="padding:0;"><img src="exports/social/twitter-header-1500x500.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>X / Twitter header</h4><div class="file">twitter-header-1500x500.png · 1500×500</div></div>
+    </a>
+    <a class="asset-card" href="exports/social/facebook-cover-820x312.png" target="_blank">
+      <div class="preview banner indigo" style="padding:0;"><img src="exports/social/facebook-cover-820x312.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Facebook cover</h4><div class="file">facebook-cover-820x312.png · 820×312</div></div>
+    </a>
+    <a class="asset-card" href="exports/social/youtube-banner-2560x1440.png" target="_blank">
+      <div class="preview indigo" style="padding:0; aspect-ratio: 16/9;"><img src="exports/social/youtube-banner-2560x1440.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>YouTube banner</h4><div class="file">youtube-banner-2560x1440.png · 2560×1440</div></div>
+    </a>
+    <a class="asset-card" href="exports/social/og-image-1200x630.png" target="_blank">
+      <div class="preview indigo" style="padding:0; aspect-ratio: 1200/630;"><img src="exports/social/og-image-1200x630.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Open Graph</h4><div class="file">og-image-1200x630.png · 1200×630</div></div>
+    </a>
+  </div>
+
+  <!-- AVATARES -->
+  <div class="group-tag" style="margin-top: 64px;">04 · Avatares</div>
+  <h2 class="section-title">Foto de perfil</h2>
+  <p class="section-desc">Logo completo em formato quadrado. Use o de Indigo como padrão.</p>
+  <div class="grid four">
+    <a class="asset-card" href="exports/avatars/avatar-indigo-1024.png" target="_blank">
+      <div class="preview indigo" style="padding:0;"><img src="exports/avatars/avatar-indigo-1024.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Indigo · 1024px</h4><div class="file">avatar-indigo-1024.png</div><div class="meta">PRIMÁRIO</div></div>
+    </a>
+    <a class="asset-card" href="exports/avatars/avatar-indigo-512.png" target="_blank">
+      <div class="preview indigo" style="padding:0;"><img src="exports/avatars/avatar-indigo-512.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Indigo · 512px</h4><div class="file">avatar-indigo-512.png</div></div>
+    </a>
+    <a class="asset-card" href="exports/avatars/avatar-white-1024.png" target="_blank">
+      <div class="preview white" style="padding:0;"><img src="exports/avatars/avatar-white-1024.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Branco · 1024px</h4><div class="file">avatar-white-1024.png</div></div>
+    </a>
+    <a class="asset-card" href="exports/avatars/avatar-turquoise-1024.png" target="_blank">
+      <div class="preview turquoise" style="padding:0;"><img src="exports/avatars/avatar-turquoise-1024.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>Turquesa · 1024px</h4><div class="file">avatar-turquoise-1024.png</div></div>
+    </a>
+  </div>
+
+  <!-- FAVICONS -->
+  <div class="group-tag" style="margin-top: 64px;">05 · Favicons</div>
+  <h2 class="section-title">Ícones para web e apps</h2>
+  <p class="section-desc">Favicons e app icons. Para tamanhos pequenos (16-32px) recomenda-se o símbolo isolado para legibilidade.</p>
+  <div class="grid four">
+    <a class="asset-card" href="exports/favicons/favicon-512.png" target="_blank">
+      <div class="preview indigo" style="padding:0;"><img src="exports/favicons/favicon-512.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>512px</h4><div class="file">favicon-512.png</div><div class="meta">PWA · APP ICON</div></div>
+    </a>
+    <a class="asset-card" href="exports/favicons/favicon-192.png" target="_blank">
+      <div class="preview indigo" style="padding:0;"><img src="exports/favicons/favicon-192.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>192px</h4><div class="file">favicon-192.png</div><div class="meta">PWA</div></div>
+    </a>
+    <a class="asset-card" href="exports/favicons/favicon-64.png" target="_blank">
+      <div class="preview indigo" style="padding:0;"><img src="exports/favicons/favicon-64.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>64px</h4><div class="file">favicon-64.png</div></div>
+    </a>
+    <a class="asset-card" href="exports/favicons/favicon-32.png" target="_blank">
+      <div class="preview indigo" style="padding:0;"><img src="exports/favicons/favicon-32.png" style="width:100%; height:100%; object-fit:cover;"></div>
+      <div class="info"><h4>32px</h4><div class="file">favicon-32.png</div><div class="meta">FAVICON CLÁSSICO</div></div>
+    </a>
+  </div>
+
+  <div style="margin-top: 96px; padding: 32px; background: white; border-radius: 12px; box-shadow: var(--shadow-sm); text-align: center;">
+    <div style="font-family: var(--font-mono); font-size: 11px; color: var(--neutral-500); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px;">DICA</div>
+    <p style="font-size: 14px; color: var(--neutral-600); max-width: 560px; margin: 0 auto;">Para baixar todos os arquivos de uma vez, abra a pasta <code style="background:var(--neutral-100); padding:2px 8px; border-radius:4px;">exports/</code> diretamente no painel de arquivos do projeto.</p>
+  </div>
+
+</div>
+
+</body>
+</html>

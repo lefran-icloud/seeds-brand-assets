@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seeds — Identidade Visual</title>
+<link rel="stylesheet" href="brand/brandbook.css">
+<link rel="icon" href="exports/favicons/favicon-192.png">
+<style>
+  body { padding: 0; }
+  .hero {
+    background: var(--indigo-600);
+    color: white;
+    padding: 96px 32px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(circle at 15% 85%, rgba(79, 238, 210, 0.18) 0%, transparent 45%),
+      radial-gradient(circle at 85% 15%, rgba(79, 238, 210, 0.10) 0%, transparent 45%);
+  }
+  .hero-inner { max-width: 1100px; margin: 0 auto; position: relative; z-index: 1; }
+  .hero .branding { display: flex; align-items: center; gap: 16px; margin-bottom: 56px; }
+  .hero .branding img { height: 32px; }
+  .hero .branding span { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.6); }
+  .hero h1 {
+    color: white;
+    font-size: clamp(48px, 6vw, 84px);
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 0.98;
+    max-width: 900px;
+  }
+  .hero h1 span { color: var(--turquoise-300); }
+  .hero p {
+    font-size: var(--text-xl);
+    color: rgba(255,255,255,0.78);
+    max-width: 680px;
+    margin-top: 28px;
+  }
+  .hero-stats { display: flex; gap: 48px; margin-top: 56px; font-family: var(--font-mono); font-size: 13px; color: rgba(255,255,255,0.6); }
+  .hero-stats div b { display: block; color: white; font-weight: 600; font-size: 18px; margin-bottom: 4px; }
+
+  .container { max-width: 1100px; margin: 0 auto; padding: 80px 32px; }
+  .grid-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 48px;
+  }
+  .grid-cards.two { grid-template-columns: repeat(2, 1fr); }
+
+  .card-link {
+    background: white;
+    border: 1px solid var(--neutral-100);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .card-link:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+  .card-link .visual {
+    aspect-ratio: 4 / 3;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--neutral-50);
+    position: relative; overflow: hidden;
+  }
+  .card-link .visual.indigo { background: var(--indigo-600); }
+  .card-link .visual.turquoise { background: var(--turquoise-300); }
+  .card-link .visual.dark { background: var(--indigo-900); }
+  .card-link .visual.cream { background: var(--neutral-100); }
+  .card-link .visual img { max-width: 60%; max-height: 60%; }
+  .card-link .visual.banner img { max-width: 85%; max-height: 80%; }
+  .card-link .info { padding: 24px; flex: 1; display: flex; flex-direction: column; }
+  .card-link .info .label {
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--neutral-500); letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .card-link .info h3 { font-size: 20px; margin-top: 6px; }
+  .card-link .info p { font-size: 14px; color: var(--neutral-600); margin-top: 8px; flex: 1; }
+  .card-link .info .meta { margin-top: 16px; font-family: var(--font-mono); font-size: 11px; color: var(--neutral-400); letter-spacing: 0.04em; }
+
+  .section-title {
+    display: flex; align-items: baseline; gap: 16px;
+    margin-bottom: 8px;
+  }
+  .section-title h2 { font-size: var(--text-3xl); }
+  .section-title .num {
+    font-family: var(--font-mono); font-size: 13px;
+    color: var(--indigo-600); letter-spacing: 0.12em;
+    text-transform: uppercase; font-weight: 600;
+  }
+  .section-desc { color: var(--neutral-600); font-size: var(--text-lg); max-width: 720px; }
+
+  .download-band {
+    background: var(--indigo-900);
+    color: white;
+    padding: 80px 32px;
+    text-align: center;
+  }
+  .download-band h2 { color: white; font-size: var(--text-4xl); }
+  .download-band p { color: rgba(255,255,255,0.7); margin-top: 16px; max-width: 600px; margin-left: auto; margin-right: auto; }
+  .download-band .pkg-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 900px;
+    margin: 48px auto 0;
+    text-align: left;
+  }
+  .download-band .pkg {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+  }
+  .download-band .pkg .icon {
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--turquoise-300); letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .download-band .pkg h4 { color: white; margin-top: 8px; }
+  .download-band .pkg p { color: rgba(255,255,255,0.6); font-size: 13px; margin-top: 8px; max-width: none; }
+
+  footer {
+    background: var(--neutral-900);
+    color: rgba(255,255,255,0.5);
+    padding: 48px 32px;
+    text-align: center;
+    font-family: var(--font-mono); font-size: 12px;
+    letter-spacing: 0.08em;
+  }
+  footer img { height: 24px; opacity: 0.8; margin-bottom: 12px; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="branding">
+      <img src="brand/logo-full-transparent.png" alt="Seeds" style="height:48px; width:auto;">
+      <span>Identity System · v1.0 · 2026</span>
+    </div>
+    <h1>O sistema de identidade visual da <span>Seeds</span> — pronto para usar.</h1>
+    <p>Logo, cores, tipografia, redes sociais, papelaria, slides e mockups. Tudo em um só lugar, navegável e exportável. Material premium para subir no projeto.</p>
+    <div class="hero-stats">
+      <div><b>11+</b>Variações de logo</div>
+      <div><b>33</b>Tons na paleta</div>
+      <div><b>9</b>Templates editáveis</div>
+      <div><b>3</b>Formatos de entrega</div>
+    </div>
+  </div>
+</header>
+
+<!-- 01 — FOUNDATIONS -->
+<section class="container">
+  <div class="section-title">
+    <span class="num">01</span>
+    <h2>Fundamentos</h2>
+  </div>
+  <p class="section-desc">A base do sistema: manual de marca completo + arquivos do logo em todas as variações.</p>
+  <div class="grid-cards two">
+    <a href="brand/Brand Book.html" class="card-link">
+      <div class="visual cream">
+        <div style="background: white; border-radius: 8px; box-shadow: var(--shadow-md); padding: 32px; width: 70%; aspect-ratio: 1/1.2; display:flex; flex-direction:column;">
+          <div style="font-family:var(--font-mono); font-size:9px; color:var(--indigo-600); letter-spacing:0.1em;">BRAND BOOK · v1</div>
+          <div style="font-family:var(--font-display); font-weight:800; font-size:24px; color:var(--indigo-900); letter-spacing:-0.03em; line-height:1; margin-top:auto;">seeds<br><span style="color:var(--turquoise-500);">on Earth.</span></div>
+          <div style="display:flex; gap:4px; margin-top:12px;">
+            <div style="width:14px; height:14px; background:var(--indigo-600); border-radius:3px;"></div>
+            <div style="width:14px; height:14px; background:var(--turquoise-300); border-radius:3px;"></div>
+            <div style="width:14px; height:14px; background:var(--neutral-900); border-radius:3px;"></div>
+          </div>
+        </div>
+      </div>
+      <div class="info">
+        <div class="label">DOCUMENTO PRINCIPAL</div>
+        <h3>Manual de Marca</h3>
+        <p>Sistema completo: marca, logo, paleta, tipografia, voz e tom, aplicações. Navegável em HTML, exportável em PDF.</p>
+        <div class="meta">brand/Brand Book.html →</div>
+      </div>
+    </a>
+    <a href="Logo Library.html" class="card-link">
+      <div class="visual indigo" style="padding: 24px;">
+        <img src="brand/logo-full-transparent.png" alt="" style="max-width: 70%; max-height: 70%; object-fit: contain;">
+      </div>
+      <div class="info">
+        <div class="label">ASSETS DO LOGO</div>
+        <h3>Logo · todas as variações</h3>
+        <p>Quadrado (256→2048px), horizontal (3:1 e 4:1), banners de redes, avatares, favicons. PNGs em alta resolução.</p>
+        <div class="meta">Logo Library.html · 30+ arquivos →</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- 02 — REDES SOCIAIS -->
+<section class="container" style="padding-top: 32px;">
+  <div class="section-title">
+    <span class="num">02</span>
+    <h2>Redes sociais</h2>
+  </div>
+  <p class="section-desc">Avatar, covers e posts prontos para Instagram, LinkedIn, X, Facebook e YouTube.</p>
+  <div class="grid-cards">
+    <a href="templates/Avatar.html" class="card-link">
+      <div class="visual indigo">
+        <div style="background: var(--indigo-700); width: 55%; height: 55%; border-radius: 50%; display:flex; align-items:center; justify-content:center; padding: 8%; box-shadow: var(--shadow-md);">
+          <img src="brand/logo-full-transparent.png" style="max-width:80%; max-height:80%; object-fit:contain;">
+        </div>
+      </div>
+      <div class="info">
+        <div class="label">PROFILE PICTURE</div>
+        <h3>Avatar</h3>
+        <p>3 variações coloridas · 1024×1024 px.</p>
+        <div class="meta">templates/Avatar.html →</div>
+      </div>
+    </a>
+    <a href="templates/LinkedIn Cover.html" class="card-link">
+      <div class="visual indigo banner">
+        <img src="exports/social/linkedin-cover-1584x396.png">
+      </div>
+      <div class="info">
+        <div class="label">COVER</div>
+        <h3>LinkedIn / X / Facebook</h3>
+        <p>3 variantes (Indigo, Turquesa, Dark) · multi-formato.</p>
+        <div class="meta">templates/LinkedIn Cover.html →</div>
+      </div>
+    </a>
+    <a href="templates/Instagram Post.html" class="card-link">
+      <div class="visual turquoise">
+        <div style="font-family:var(--font-display); font-weight:800; font-size:48px; color:var(--indigo-900); letter-spacing:-0.03em; line-height:1; text-align:center;">Plant<br>ideas.</div>
+      </div>
+      <div class="info">
+        <div class="label">SOCIAL POST</div>
+        <h3>Instagram · 6 templates</h3>
+        <p>Quote posts, gradient, dark mode, light, logo lockup.</p>
+        <div class="meta">templates/Instagram Post.html →</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- 03 — APLICAÇÕES -->
+<section class="container" style="padding-top: 32px;">
+  <div class="section-title">
+    <span class="num">03</span>
+    <h2>Papelaria & comunicação</h2>
+  </div>
+  <p class="section-desc">Cartão de visita, papel timbrado, assinatura de e-mail e apresentações.</p>
+  <div class="grid-cards">
+    <a href="templates/Business Card.html" class="card-link">
+      <div class="visual cream">
+        <div style="background:var(--indigo-600); width: 60%; aspect-ratio: 1.7/1; border-radius: 8px; box-shadow: var(--shadow-lg); display: flex; align-items:center; justify-content:center; transform: rotate(-4deg); padding: 16px;">
+          <img src="brand/logo-full-transparent.png" style="max-width:80%; max-height:80%; object-fit:contain;">
+        </div>
+      </div>
+      <div class="info">
+        <div class="label">PAPELARIA</div>
+        <h3>Cartão de visita</h3>
+        <p>Frente e verso · 90×50 mm · pronto para impressão.</p>
+        <div class="meta">templates/Business Card.html →</div>
+      </div>
+    </a>
+    <a href="templates/Letterhead.html" class="card-link">
+      <div class="visual cream">
+        <div style="background: white; width: 50%; aspect-ratio: 1/1.41; box-shadow: var(--shadow-md); padding: 12px;">
+          <img src="brand/logo-horizontal-indigo.png" style="width:60%; border-radius:2px;">
+          <div style="height:5px; background:var(--neutral-100); margin-top:10px; width:90%; border-radius:2px;"></div>
+          <div style="height:4px; background:var(--neutral-100); margin-top:5px; width:80%; border-radius:2px;"></div>
+          <div style="height:4px; background:var(--neutral-100); margin-top:4px; width:85%; border-radius:2px;"></div>
+        </div>
+      </div>
+      <div class="info">
+        <div class="label">DOCUMENTO</div>
+        <h3>Papel timbrado A4</h3>
+        <p>Para cartas, propostas e comunicados oficiais.</p>
+        <div class="meta">templates/Letterhead.html →</div>
+      </div>
+    </a>
+    <a href="templates/Email Signature.html" class="card-link">
+      <div class="visual cream">
+        <div style="background:white; padding:16px; border-radius:8px; box-shadow:var(--shadow-md); display:flex; align-items:center; gap:14px; max-width:80%;">
+          <img src="brand/logo-full-onlight.png" style="height:48px; width:auto;">
+          <div style="border-left:2px solid var(--turquoise-300); padding-left:14px;">
+            <div style="font-family:var(--font-display); font-weight:700; font-size:13px; color:var(--indigo-900);">Maria Silva</div>
+            <div style="font-family:var(--font-body); font-size:10px; color:var(--neutral-500);">Community Lead · Seeds</div>
+          </div>
+        </div>
+      </div>
+      <div class="info">
+        <div class="label">COMUNICAÇÃO</div>
+        <h3>Assinatura de e-mail</h3>
+        <p>2 variantes (completa e compacta) · HTML responsivo.</p>
+        <div class="meta">templates/Email Signature.html →</div>
+      </div>
+    </a>
+    <a href="templates/Slide Template.html" class="card-link">
+      <div class="visual indigo">
+        <div style="background:var(--indigo-600); width:75%; aspect-ratio:16/9; border-radius:6px; padding: 18px; display:flex; flex-direction:column; justify-content:space-between; box-shadow: var(--shadow-md);">
+          <img src="brand/logo-full-transparent.png" style="height:32px; width:auto; align-self:flex-start;">
+          <div>
+            <div style="font-family:var(--font-display); font-weight:800; font-size:18px; color:white; letter-spacing:-0.02em;">Quarterly review</div>
+            <div style="font-family:var(--font-body); font-size:9px; color:rgba(255,255,255,0.6); margin-top:4px;">Q2 2026 · Community growth</div>
+          </div>
+        </div>
+      </div>
+      <div class="info">
+        <div class="label">APRESENTAÇÃO</div>
+        <h3>Template de slides 16:9</h3>
+        <p>6 layouts: capa, divisor, conteúdo, stats, citação, fechamento.</p>
+        <div class="meta">templates/Slide Template.html →</div>
+      </div>
+    </a>
+    <a href="templates/Mockups.html" class="card-link">
+      <div class="visual cream" style="gap: 8px;">
+        <div style="background:var(--indigo-600); width:80px; height:90px; clip-path: polygon(20% 8%, 35% 0%, 65% 0%, 80% 8%, 100% 22%, 92% 30%, 80% 22%, 80% 100%, 20% 100%, 20% 22%, 8% 30%, 0% 22%); display:flex; align-items:flex-start; justify-content:center; padding-top:24px;">
+          <img src="brand/symbol-turquoise.png" style="width:55%;">
+        </div>
+        <div style="background:var(--turquoise-300); width:70px; height:70px; border-radius:50%; border: 4px solid white; display:flex; align-items:center; justify-content:center;">
+          <img src="brand/symbol-indigo.png" style="width:60%;">
+        </div>
+      </div>
+      <div class="info">
+        <div class="label">APLICAÇÃO FÍSICA</div>
+        <h3>Mockups · Merch</h3>
+        <p>Camiseta · caneca · totebag · adesivo redondo.</p>
+        <div class="meta">templates/Mockups.html →</div>
+      </div>
+    </a>
+    <a href="exports/favicons" class="card-link">
+      <div class="visual cream" style="gap:12px;">
+        <div style="background:var(--indigo-600); width:32px; height:32px; border-radius:6px; display:flex; align-items:center; justify-content:center;">
+          <img src="brand/symbol-turquoise.png" style="width:60%;">
+        </div>
+        <div style="background:var(--indigo-600); width:48px; height:48px; border-radius:8px; display:flex; align-items:center; justify-content:center;">
+          <img src="brand/symbol-turquoise.png" style="width:60%;">
+        </div>
+        <div style="background:var(--indigo-600); width:80px; height:80px; border-radius:14px; display:flex; align-items:center; justify-content:center;">
+          <img src="brand/symbol-turquoise.png" style="width:60%;">
+        </div>
+      </div>
+      <div class="info">
+        <div class="label">ÍCONES</div>
+        <h3>Favicons & app icons</h3>
+        <p>32, 64, 192, 512 px · pronto para web e PWA.</p>
+        <div class="meta">exports/favicons/ →</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section class="download-band">
+  <h2 style="font-size: 36px;">Pacote completo, pronto para subir.</h2>
+  <p>Toda a identidade está estruturada em pastas — fontes, manual, logo, templates e exports prontos para uso direto.</p>
+  <div class="pkg-row">
+    <div class="pkg">
+      <div class="icon">/brand</div>
+      <h4>Sistema de marca</h4>
+      <p>tokens.css · brandbook.css · símbolos coloridos · logos compostos.</p>
+    </div>
+    <div class="pkg">
+      <div class="icon">/templates</div>
+      <h4>Templates editáveis</h4>
+      <p>HTML editáveis: avatar, covers, posts, papelaria, slides, mockups.</p>
+    </div>
+    <div class="pkg">
+      <div class="icon">/exports</div>
+      <h4>PNGs prontos para uso</h4>
+      <p>Logo, banners, avatares, covers de redes, favicons em alta resolução.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <img src="brand/logo-full-transparent.png" alt="" style="height: 48px; width: auto;">
+  <div>SEEDS · IDENTITY SYSTEM v1.0 · 2026</div>
+</footer>
+
+</body>
+</html>

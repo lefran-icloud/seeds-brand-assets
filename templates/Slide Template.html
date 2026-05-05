@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Seeds — Slide Template</title>
+<link rel="stylesheet" href="../brand/brandbook.css">
+<style>
+  body { padding: 48px 32px; background: var(--neutral-100); }
+  h1 { text-align: center; margin-bottom: 16px; }
+  .sub { text-align: center; color: var(--neutral-500); margin-bottom: 48px; font-family: var(--font-mono); font-size: 13px; }
+  .grid { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .slide-wrap { }
+  .slide-label { font-family: var(--font-mono); font-size: 11px; color: var(--neutral-500); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; }
+  .slide {
+    aspect-ratio: 16/9; border-radius: 8px; overflow: hidden;
+    box-shadow: var(--shadow-md);
+    position: relative;
+    display: flex;
+  }
+  /* COVER */
+  .slide.cover { background: var(--indigo-600); align-items: center; padding: 48px; }
+  .slide.cover::before {
+    content: ""; position: absolute;
+    bottom: -100px; right: -100px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(79,238,210,0.4) 0%, transparent 70%);
+  }
+  .slide.cover .content { position: relative; z-index: 1; color: white; }
+  .slide.cover .logo-full { height: 96px; margin-bottom: 32px; width: auto; display: block; }
+  .slide.cover h2 { color: white; font-size: 48px; line-height: 1; letter-spacing: -0.03em; font-weight: 800; }
+  .slide.cover h2 span { color: var(--turquoise-300); }
+  .slide.cover .meta { font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,0.6); margin-top: 24px; letter-spacing: 0.08em; text-transform: uppercase; }
+  /* SECTION */
+  .slide.section-divider { background: var(--turquoise-300); align-items: center; padding: 48px; }
+  .slide.section-divider .num { font-family: var(--font-mono); font-size: 14px; color: var(--indigo-700); letter-spacing: 0.1em; margin-bottom: 16px; }
+  .slide.section-divider h2 { color: var(--indigo-900); font-size: 56px; line-height: 1; letter-spacing: -0.04em; font-weight: 800; }
+  /* CONTENT */
+  .slide.content-slide { background: white; padding: 36px 48px; flex-direction: column; }
+  .slide.content-slide .top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+  .slide.content-slide .top img { height: 18px; }
+  .slide.content-slide .pagenum { font-family: var(--font-mono); font-size: 11px; color: var(--neutral-400); }
+  .slide.content-slide h3 { font-size: 28px; color: var(--indigo-900); margin-bottom: 8px; }
+  .slide.content-slide .body { font-size: 14px; color: var(--neutral-600); line-height: 1.5; }
+  .slide.content-slide .stat-row { display: flex; gap: 32px; margin-top: 16px; }
+  .slide.content-slide .stat .num { font-family: var(--font-display); font-size: 40px; font-weight: 800; color: var(--indigo-600); letter-spacing: -0.02em; line-height: 1; }
+  .slide.content-slide .stat .lbl { font-family: var(--font-mono); font-size: 10px; color: var(--neutral-500); letter-spacing: 0.06em; text-transform: uppercase; margin-top: 4px; }
+  /* QUOTE */
+  .slide.quote-slide { background: var(--indigo-900); padding: 56px; flex-direction: column; justify-content: center; }
+  .slide.quote-slide .q { font-family: var(--font-display); font-weight: 700; font-size: 28px; color: white; line-height: 1.25; letter-spacing: -0.02em; }
+  .slide.quote-slide .q span { color: var(--turquoise-300); }
+  .slide.quote-slide .author { font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,0.6); margin-top: 24px; letter-spacing: 0.08em; }
+  /* CLOSING */
+  .slide.closing { background: var(--indigo-600); align-items: center; justify-content: center; padding: 48px; flex-direction: column; }
+  .slide.closing img.logo-full { height: 120px; margin-bottom: 24px; width: auto; }
+  .slide.closing .thanks { font-family: var(--font-display); font-weight: 800; color: white; font-size: 56px; letter-spacing: -0.04em; }
+  .slide.closing .url { font-family: var(--font-mono); font-size: 12px; color: rgba(255,255,255,0.6); margin-top: 16px; letter-spacing: 0.1em; }
+</style>
+</head>
+<body>
+  <h1>Template de Apresentação</h1>
+  <p class="sub">16:9 · 6 layouts essenciais</p>
+
+  <div class="grid">
+    <div class="slide-wrap">
+      <div class="slide-label">01 · CAPA</div>
+      <div class="slide cover">
+        <div class="content">
+          <img class="logo-full" src="../brand/logo-full-transparent.png" alt="seeds">
+          <h2>Plant ideas.<br><span>Grow together.</span></h2>
+          <div class="meta">Q2 2026 · Community Update</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-wrap">
+      <div class="slide-label">02 · DIVISOR DE SEÇÃO</div>
+      <div class="slide section-divider">
+        <div>
+          <div class="num">01 — Visão</div>
+          <h2>Onde estamos<br>indo.</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-wrap">
+      <div class="slide-label">03 · CONTEÚDO + STATS</div>
+      <div class="slide content-slide">
+        <div class="top">
+          <img src="../brand/symbol-indigo.png">
+          <div class="pagenum">03 / 24</div>
+        </div>
+        <h3>A comunidade em números</h3>
+        <p class="body">Crescimento constante em conexões reais — não apenas membros, mas vínculos que produzem encontros, projetos e oportunidades.</p>
+        <div class="stat-row">
+          <div class="stat"><div class="num">12k+</div><div class="lbl">Membros</div></div>
+          <div class="stat"><div class="num">87</div><div class="lbl">Países</div></div>
+          <div class="stat"><div class="num">340</div><div class="lbl">Encontros / ano</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="slide-wrap">
+      <div class="slide-label">04 · CITAÇÃO</div>
+      <div class="slide quote-slide">
+        <div class="q">"Sozinhos somos sementes.<br><span>Juntos, somos um campo."</span></div>
+        <div class="author">— MANIFESTO SEEDS</div>
+      </div>
+    </div>
+
+    <div class="slide-wrap">
+      <div class="slide-label">05 · CONTEÚDO TEXTO</div>
+      <div class="slide content-slide">
+        <div class="top">
+          <img src="../brand/symbol-indigo.png">
+          <div class="pagenum">05 / 24</div>
+        </div>
+        <h3>Por que existimos</h3>
+        <p class="body">Boas ideias morrem quando ficam sozinhas. Nossa missão é simples: garantir que cada ideia, projeto ou propósito encontre as pessoas certas para crescer. Conexões com intenção, não apenas em quantidade.</p>
+      </div>
+    </div>
+
+    <div class="slide-wrap">
+      <div class="slide-label">06 · ENCERRAMENTO</div>
+      <div class="slide closing">
+        <img class="logo-full" src="../brand/logo-full-transparent.png" alt="seeds">
+        <div class="thanks">Obrigado.</div>
+        <div class="url">SEEDSONEARTH.COM</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

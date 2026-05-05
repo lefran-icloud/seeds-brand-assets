@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Seeds — Instagram Posts</title>
+<link rel="stylesheet" href="../brand/brandbook.css">
+<style>
+  body { padding: 48px 32px; background: var(--neutral-100); }
+  h1 { text-align: center; margin-bottom: 48px; }
+  .grid {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 32px; max-width: 1200px; margin: 0 auto;
+  }
+  .post {
+    aspect-ratio: 1 / 1;
+    border-radius: 12px; overflow: hidden;
+    box-shadow: var(--shadow-md);
+    display: flex; flex-direction: column;
+    padding: 48px;
+    position: relative;
+    color: white;
+  }
+  .post .branding {
+    display: flex; align-items: center; gap: 12px;
+    font-family: var(--font-mono); font-size: 14px;
+    letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .post .branding img { height: 24px; }
+  .post .body { flex: 1; display: flex; align-items: center; }
+  .post .quote-text {
+    font-family: var(--font-display); font-weight: 800;
+    font-size: 56px; letter-spacing: -0.03em; line-height: 0.95;
+  }
+  .post .footer {
+    font-family: var(--font-mono); font-size: 13px;
+    opacity: 0.7;
+  }
+  .post.indigo { background: var(--indigo-600); }
+  .post.indigo .quote-text span { color: var(--turquoise-300); }
+  .post.turquoise { background: var(--turquoise-300); color: var(--indigo-900); }
+  .post.dark { background: var(--indigo-900); }
+  .post.dark .quote-text span { color: var(--turquoise-300); }
+  .post.white { background: white; color: var(--indigo-900); border: 1px solid var(--neutral-100); }
+  .post.white .quote-text span { color: var(--turquoise-500); }
+  .post.gradient {
+    background: linear-gradient(135deg, var(--indigo-700) 0%, var(--indigo-900) 100%);
+    position: relative; overflow: hidden;
+  }
+  .post.gradient::before {
+    content: ""; position: absolute;
+    width: 400px; height: 400px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(79,238,210,0.4) 0%, transparent 70%);
+    bottom: -100px; right: -100px;
+  }
+  .post.gradient .quote-text span { color: var(--turquoise-300); }
+  .post-label {
+    font-family: var(--font-mono); font-size: 11px;
+    color: var(--neutral-500); letter-spacing: 0.06em;
+    text-transform: uppercase; text-align: center;
+    margin-top: 16px;
+  }
+  .label-h { font-family: var(--font-mono); font-size: 12px; color: var(--neutral-500); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 12px; }
+</style>
+</head>
+<body>
+  <h1>Instagram Posts</h1>
+  <p style="text-align:center; color:var(--neutral-500); margin-bottom:48px;">1080 × 1080 px · 6 templates editáveis</p>
+
+  <div class="grid">
+    <div>
+      <div class="post indigo">
+        <div class="branding"><img src="../brand/symbol-turquoise.png" alt=""> seeds</div>
+        <div class="body">
+          <div class="quote-text">Plant<br>ideas.<br><span>Grow<br>together.</span></div>
+        </div>
+        <div class="footer">@seedsonearth</div>
+      </div>
+      <div class="post-label">01 · INDIGO QUOTE</div>
+    </div>
+
+    <div>
+      <div class="post turquoise">
+        <div class="branding" style="color:var(--indigo-700);"><img src="../brand/symbol-indigo.png" alt=""> seeds</div>
+        <div class="body">
+          <div class="quote-text">Sozinhos somos<br>sementes.<br>Juntos, somos<br>um campo.</div>
+        </div>
+        <div class="footer" style="color:var(--indigo-700);">— Seeds</div>
+      </div>
+      <div class="post-label">02 · TURQUOISE QUOTE</div>
+    </div>
+
+    <div>
+      <div class="post dark">
+        <div class="branding"><img src="../brand/symbol-turquoise.png" alt=""> seeds</div>
+        <div class="body">
+          <div class="quote-text">Boas ideias<br>precisam de<br><span>boas pessoas.</span></div>
+        </div>
+        <div class="footer">@seedsonearth</div>
+      </div>
+      <div class="post-label">03 · DARK MODE</div>
+    </div>
+
+    <div>
+      <div class="post white">
+        <div class="branding" style="color:var(--neutral-500);"><img src="../brand/symbol-indigo.png" alt=""> seeds</div>
+        <div class="body">
+          <div class="quote-text">Encontre<br>quem faz seu<br><span>próximo passo</span><br>fazer sentido.</div>
+        </div>
+        <div class="footer" style="color:var(--neutral-500);">seedsonearth.com</div>
+      </div>
+      <div class="post-label">04 · LIGHT</div>
+    </div>
+
+    <div>
+      <div class="post gradient">
+        <div class="branding"><img src="../brand/symbol-turquoise.png" alt=""> seeds</div>
+        <div class="body" style="position:relative; z-index:1;">
+          <div class="quote-text">Crescer<br>é verbo<br><span>plural.</span></div>
+        </div>
+        <div class="footer" style="position:relative; z-index:1;">join us · seedsonearth.com</div>
+      </div>
+      <div class="post-label">05 · GRADIENT</div>
+    </div>
+
+    <div>
+      <div class="post indigo" style="padding: 0; align-items: center; justify-content: center;">
+        <div style="position:relative; width:100%; height:100%; display:flex; align-items:center; justify-content:center; flex-direction: column; gap: 24px;">
+          <img src="../brand/symbol-turquoise.png" style="width:50%;">
+          <div style="font-family:var(--font-display); font-weight:800; font-size:88px; color:white; letter-spacing:-0.04em;">seeds</div>
+          <div style="font-family:var(--font-mono); font-size: 16px; color: rgba(255,255,255,0.5); letter-spacing:0.2em; text-transform:uppercase;">on earth</div>
+        </div>
+      </div>
+      <div class="post-label">06 · LOGO POST</div>
+    </div>
+  </div>
+</body>
+</html>

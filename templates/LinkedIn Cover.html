@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Seeds — LinkedIn Cover</title>
+<link rel="stylesheet" href="../brand/brandbook.css">
+<style>
+  body { padding: 48px 32px; background: var(--neutral-100); }
+  h1 { text-align: center; }
+  .stage { max-width: 1200px; margin: 0 auto; }
+  .cover-frame {
+    width: 100%; aspect-ratio: 1584 / 396;
+    border-radius: 12px; overflow: hidden;
+    position: relative;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: var(--shadow-lg);
+    margin-bottom: 16px;
+    background: var(--indigo-600);
+  }
+  .cover-frame::before {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 20% 80%, rgba(79, 238, 210, 0.18) 0%, transparent 50%);
+  }
+  .cover-frame img.logo {
+    position: relative; z-index: 1;
+    height: 78%; width: auto;
+  }
+  .cover-frame.indigo-deep { background: var(--indigo-900); }
+  .cover-frame.indigo-deep::before { background: radial-gradient(circle at 80% 20%, rgba(79, 238, 210, 0.14) 0%, transparent 55%); }
+  .cover-frame.turquoise { background: var(--turquoise-300); }
+  .cover-frame.turquoise::before { background: none; }
+  .cover-frame.with-tagline {
+    flex-direction: column; gap: 0; padding: 0;
+  }
+  .cover-frame.with-tagline img.logo { height: 60%; }
+  .cover-frame.with-tagline .tagline {
+    position: relative; z-index: 1;
+    font-family: var(--font-body); font-size: 22px;
+    color: rgba(255,255,255,0.78); margin-top: 16px;
+  }
+  .label {
+    font-family: var(--font-mono); font-size: 12px;
+    color: var(--neutral-500); letter-spacing: 0.08em;
+    text-transform: uppercase; margin: 32px 0 12px;
+  }
+  .meta { text-align:center; color:var(--neutral-500); margin-bottom:48px; font-size: 14px; }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <h1>LinkedIn Cover</h1>
+    <div class="meta">1584 × 396 px · 4:1 · Logo completo (símbolo + "seeds") como unidade</div>
+
+    <div class="label">Variante A · Indigo (oficial)</div>
+    <div class="cover-frame">
+      <img class="logo" src="../brand/logo-full-transparent.png" alt="seeds">
+    </div>
+
+    <div class="label">Variante B · Indigo profundo</div>
+    <div class="cover-frame indigo-deep">
+      <img class="logo" src="../brand/logo-full-transparent.png" alt="seeds">
+    </div>
+
+    <div class="label">Variante C · Turquesa</div>
+    <div class="cover-frame turquoise">
+      <img class="logo" src="../brand/logo-full-onlight.png" alt="seeds">
+    </div>
+
+    <div class="label">Variante D · Indigo + tagline</div>
+    <div class="cover-frame with-tagline">
+      <img class="logo" src="../brand/logo-full-transparent.png" alt="seeds">
+      <div class="tagline">comunidade global · plantando ideias, crescendo junto.</div>
+    </div>
+  </div>
+</body>
+</html>

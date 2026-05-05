@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 558 322" fill="none">
+  
+  
+  <circle cx="118" cy="60" r="46" fill="#4FEED2"></circle>
+  <circle cx="279" cy="55" r="60" fill="#4FEED2"></circle>
+  <circle cx="440" cy="60" r="46" fill="#4FEED2"></circle>
+
+  
+  
+  <path d="M 30 175 Q 130 130 230 175 Q 130 220 30 175 Z M 60 175 Q 130 195 200 175 Q 130 200 60 175 Z" fill="#4FEED2" fill-rule="evenodd"></path>
+
+  
+  <path d="M 328 175 Q 428 130 528 175 Q 428 220 328 175 Z M 358 175 Q 428 195 498 175 Q 428 200 358 175 Z" fill="#4FEED2" fill-rule="evenodd"></path>
+
+  
+  <path d="M 159 250 Q 279 195 399 250 Q 279 305 159 250 Z M 189 252 Q 279 282 369 252 Q 279 285 189 252 Z" fill="#4FEED2" fill-rule="evenodd"></path>
+</svg>

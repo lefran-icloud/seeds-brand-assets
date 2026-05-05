@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Seeds — Banners horizontais</title>
+<style>
+  :root {
+    --indigo: #353088;
+    --turquoise: #4FEED2;
+    --ink: #1a1a2e;
+    --paper: #f5f5f7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #ececef; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; color: var(--ink); }
+  body { padding: 48px 32px 96px; }
+  .page-header {
+    max-width: 1200px;
+    margin: 0 auto 40px;
+  }
+  .page-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 6px;
+  }
+  .page-header p {
+    font-size: 14px;
+    color: #666;
+  }
+  .section {
+    max-width: 1200px;
+    margin: 0 auto 48px;
+  }
+  .section-label {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 11px;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+  .section-label .name {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .section-label .ratio {
+    color: #aaa;
+  }
+
+  /* The actual banner — designed at fixed pixel size for export */
+  .banner {
+    display: block;
+    background: var(--indigo);
+    overflow: hidden;
+    position: relative;
+    border-radius: 4px;
+  }
+  .banner-3x1 { width: 1200px; height: 400px; }
+  .banner-4x1 { width: 1600px; height: 400px; }
+
+  /* Fit-to-page preview wrapper */
+  .preview {
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 4px 12px rgba(0,0,0,0.04);
+    overflow: hidden;
+  }
+  .scaler {
+    transform-origin: top left;
+  }
+
+  /* Layout A: símbolo à esquerda, "seeds" à direita, alinhamento horizontal */
+  .layout-a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 56px;
+    padding: 0 80px;
+  }
+  .layout-a .symbol {
+    flex: 0 0 auto;
+  }
+  .layout-a .wordmark {
+    color: white;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+
+  /* Layout B: símbolo + texto centralizados, com mais respiro e divisor */
+  .layout-b {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 48px;
+    padding: 0 80px;
+  }
+  .layout-b .divider {
+    width: 2px;
+    align-self: stretch;
+    background: rgba(255,255,255,0.15);
+    margin: 60px 0;
+  }
+
+  /* Layout C: símbolo à esquerda, texto à direita com tagline */
+  .layout-c {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 56px;
+    padding: 0 88px;
+  }
+  .layout-c .text-block {
+    color: white;
+  }
+  .layout-c .wordmark-c {
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 0.95;
+  }
+  .layout-c .tagline {
+    color: rgba(255,255,255,0.7);
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    margin-top: 10px;
+  }
+
+  /* Layout D: full-bleed centralizado, simples */
+  .layout-d {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+  }
+
+  /* Sizes for the wordmark */
+  .wm-xl { font-size: 200px; }
+  .wm-lg { font-size: 160px; }
+  .wm-md { font-size: 140px; }
+
+  /* Typeface — clean geometric, similar to original */
+  .wordmark, .wordmark-c {
+    font-family: "Inter", "SF Pro Display", -apple-system, "Segoe UI", system-ui, sans-serif;
+    font-weight: 800;
+  }
+
+  .download-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 11px;
+    color: #353088;
+    text-decoration: none;
+    background: #eef0fa;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background 0.15s;
+  }
+  .download-link:hover {
+    background: #dee2f5;
+  }
+  .download-link::before {
+    content: "↓";
+    font-weight: 700;
+  }
+
+  /* Color tokens reference card */
+  .tokens {
+    max-width: 1200px;
+    margin: 64px auto 0;
+    background: white;
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+  }
+  .tokens h2 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #555;
+  }
+  .swatches {
+    display: flex;
+    gap: 16px;
+  }
+  .swatch {
+    flex: 1;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #eee;
+  }
+  .swatch-color {
+    height: 80px;
+  }
+  .swatch-meta {
+    padding: 12px;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    font-size: 12px;
+  }
+  .swatch-meta .name {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .swatch-meta .hex {
+    color: #666;
+  }
+</style>
+</head>
+<body>
+
+<div class="page-header">
+  <h1>Seeds — Versões horizontais (banner)</h1>
+  <p>Layouts em proporções 3:1 e 4:1 sobre o azul-índigo da marca, prontos para exportar como PNG.</p>
+</div>
+
+<!-- Layout A — 3:1 — símbolo + wordmark lado a lado -->
+<div class="section">
+  <div class="section-label">
+    <span class="name">Layout A</span>
+    <span class="ratio">3:1 · 1200 × 400</span>
+    <span>· símbolo + wordmark, alinhamento horizontal clássico</span>
+  </div>
+  <a class="download-link" href="exports/seeds-banner-3x1-A.png" download>seeds-banner-3x1-A.png · 2400×800</a>
+  <div class="preview" style="margin-top:12px;">
+    <div class="scaler" style="transform: scale(0.95);">
+      <div class="banner banner-3x1 layout-a" id="banner-a">
+        <img class="symbol" src="assets/seeds-symbol-transparent.png" alt="Seeds" style="height: 220px; width: auto;">
+        <span class="wordmark wm-xl">seeds</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Layout B — 3:1 — com divisor -->
+<div class="section">
+  <div class="section-label">
+    <span class="name">Layout B</span>
+    <span class="ratio">3:1 · 1200 × 400</span>
+    <span>· com divisor sutil entre símbolo e wordmark</span>
+  </div>
+  <a class="download-link" href="exports/seeds-banner-3x1-B.png" download>seeds-banner-3x1-B.png · 2400×800</a>
+  <div class="preview" style="margin-top:12px;">
+    <div class="scaler" style="transform: scale(0.95);">
+      <div class="banner banner-3x1 layout-b" id="banner-b">
+        <img class="symbol" src="assets/seeds-symbol-transparent.png" alt="Seeds" style="height: 200px; width: auto;">
+        <div class="divider"></div>
+        <span class="wordmark wm-lg">seeds</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Layout C — 4:1 — banner mais largo com tagline -->
+<div class="section">
+  <div class="section-label">
+    <span class="name">Layout C</span>
+    <span class="ratio">4:1 · 1600 × 400</span>
+    <span>· banner largo com tagline opcional</span>
+  </div>
+  <a class="download-link" href="exports/seeds-banner-4x1-C.png" download>seeds-banner-4x1-C.png · 3200×800</a>
+  <div class="preview" style="margin-top:12px;">
+    <div class="scaler" style="transform: scale(0.71);">
+      <div class="banner banner-4x1 layout-c" id="banner-c">
+        <img class="symbol" src="assets/seeds-symbol-transparent.png" alt="Seeds" style="height: 220px; width: auto;">
+        <div class="text-block">
+          <div class="wordmark-c wm-xl">seeds</div>
+          <div class="tagline">growing together</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Layout D — 4:1 — limpo, centralizado -->
+<div class="section">
+  <div class="section-label">
+    <span class="name">Layout D</span>
+    <span class="ratio">4:1 · 1600 × 400</span>
+    <span>· versão limpa, centralizada — ideal para cover</span>
+  </div>
+  <a class="download-link" href="exports/seeds-banner-4x1-D.png" download>seeds-banner-4x1-D.png · 3200×800</a>
+  <div class="preview" style="margin-top:12px;">
+    <div class="scaler" style="transform: scale(0.71);">
+      <div class="banner banner-4x1 layout-d" id="banner-d">
+        <img class="symbol" src="assets/seeds-symbol-transparent.png" alt="Seeds" style="height: 200px; width: auto;">
+        <span class="wordmark wm-lg">seeds</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Color tokens -->
+<div class="tokens">
+  <h2>Cores da marca</h2>
+  <div class="swatches">
+    <div class="swatch">
+      <div class="swatch-color" style="background: #353088;"></div>
+      <div class="swatch-meta">
+        <div class="name">Indigo (fundo)</div>
+        <div class="hex">#353088 · rgb(53, 48, 138)</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background: #4FEED2;"></div>
+      <div class="swatch-meta">
+        <div class="name">Turquoise (símbolo)</div>
+        <div class="hex">#4FEED2 · rgb(79, 238, 210)</div>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background: #FFFFFF; border: 1px solid #eee;"></div>
+      <div class="swatch-meta">
+        <div class="name">White (wordmark)</div>
+        <div class="hex">#FFFFFF</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Adjust scaler so banners fit page width (max 1168px usable inside .preview padding)
+  function fit() {
+    const maxW = Math.min(window.innerWidth - 96, 1168) - 32;
+    document.querySelectorAll('.preview').forEach(p => {
+      const banner = p.querySelector('.banner');
+      const scaler = p.querySelector('.scaler');
+      if (!banner || !scaler) return;
+      const bw = banner.offsetWidth;
+      const scale = Math.min(1, maxW / bw);
+      scaler.style.transform = `scale(${scale})`;
+      scaler.style.height = (banner.offsetHeight * scale) + 'px';
+      scaler.style.width = (bw * scale) + 'px';
+    });
+  }
+  window.addEventListener('resize', fit);
+  window.addEventListener('load', fit);
+  fit();
+</script>
+
+</body>
+</html>
