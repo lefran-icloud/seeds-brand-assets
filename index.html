@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seeds — Brand Assets</title>
+<meta name="description" content="Brand assets oficiais do Seeds Institute. Manifesto, identidade visual, logos, cores, tipografia e templates.">
+
+<!-- Open Graph / Social media preview -->
+<meta property="og:title" content="Seeds — Brand Assets">
+<meta property="og:description" content="Pessoas são sementes. Conectadas, florescem.">
+<meta property="og:image" content="https://raw.githubusercontent.com/lefran-icloud/seeds-brand-assets/main/exports/social/og-image-1200x630.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lefran-icloud.github.io/seeds-brand-assets/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/png" href="exports/favicons/favicon-512.png">
+<link rel="apple-touch-icon" href="exports/favicons/favicon-192.png">
+
+<!-- Fontes oficiais Seeds -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  /* Cores oficiais Seeds */
+  --seeds-indigo: #353088;
+  --seeds-turquoise: #4FEED2;
+  --indigo-50:  #eef0fa;
+  --indigo-100: #d8dcf2;
+  --indigo-200: #b3baea;
+  --indigo-700: #2b2870;
+  --indigo-800: #1f1d54;
+  --indigo-900: #14133a;
+  --indigo-950: #0a0a22;
+  --turquoise-200: #92f5dd;
+  --turquoise-400: #28d7b9;
+  --neutral-50:  #f7f7fa;
+  --neutral-100: #eeeef3;
+  --neutral-200: #d9dae3;
+  --neutral-300: #b8bac9;
+  --neutral-500: #5f6378;
+  --neutral-700: #2d303d;
+
+  /* Tipografia oficial */
+  --font-display: "Manrope", -apple-system, system-ui, sans-serif;
+  --font-body:    "Inter", -apple-system, system-ui, sans-serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--seeds-indigo);
+  color: white;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* === HERO === */
+.hero {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 64px 32px;
+  background:
+    radial-gradient(ellipse at top right, rgba(79, 238, 210, 0.15), transparent 60%),
+    radial-gradient(ellipse at bottom left, rgba(79, 238, 210, 0.08), transparent 50%),
+    var(--seeds-indigo);
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+}
+.hero-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--seeds-turquoise);
+  margin-bottom: 64px;
+  opacity: 0;
+  animation: fadeInUp 0.8s 0.1s ease-out forwards;
+}
+.hero-eyebrow::before {
+  content: "";
+  width: 32px;
+  height: 1px;
+  background: var(--seeds-turquoise);
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 9vw, 128px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  margin-bottom: 32px;
+  opacity: 0;
+  animation: fadeInUp 0.8s 0.3s ease-out forwards;
+}
+.hero h1 .turquoise {
+  color: var(--seeds-turquoise);
+}
+.hero-tagline {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 500;
+  line-height: 1.3;
+  max-width: 700px;
+  margin-bottom: 48px;
+  color: rgba(255, 255, 255, 0.92);
+  opacity: 0;
+  animation: fadeInUp 0.8s 0.5s ease-out forwards;
+}
+.hero-tagline em {
+  font-style: italic;
+  color: var(--seeds-turquoise);
+  font-weight: 400;
+}
+.hero-meta {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  opacity: 0;
+  animation: fadeInUp 0.8s 0.7s ease-out forwards;
+}
+.hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+.hero-meta span::before {
+  content: "";
+  width: 4px; height: 4px; border-radius: 50%;
+  background: var(--seeds-turquoise);
+}
+.hero-scroll {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+  opacity: 0;
+  animation: fadeInUp 0.8s 1s ease-out forwards;
+}
+.hero-scroll::after {
+  content: "";
+  display: block;
+  width: 1px; height: 32px;
+  background: linear-gradient(to bottom, var(--seeds-turquoise), transparent);
+  margin: 12px auto 0;
+  animation: scrollPulse 2s ease-in-out infinite;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes scrollPulse {
+  0%, 100% { transform: scaleY(1); opacity: 1; }
+  50% { transform: scaleY(0.5); opacity: 0.4; }
+}
+
+/* === SECTIONS === */
+.section {
+  padding: 120px 32px;
+  position: relative;
+}
+.section-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--seeds-turquoise);
+  margin-bottom: 24px;
+}
+.section-eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--seeds-turquoise);
+}
+.section h2 {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 24px;
+}
+.section-lede {
+  font-size: 20px;
+  line-height: 1.5;
+  max-width: 720px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 64px;
+}
+
+/* === DOCUMENTS === */
+.documents {
+  background: var(--indigo-900);
+}
+.docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 48px;
+}
+.doc-card {
+  display: block;
+  padding: 40px 32px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+.doc-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(79, 238, 210, 0.06), transparent 50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.doc-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--seeds-turquoise);
+  transform: translateY(-4px);
+}
+.doc-card:hover::before { opacity: 1; }
+
+.doc-card-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  color: var(--seeds-turquoise);
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 1;
+}
+.doc-card-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 12px;
+  position: relative;
+  z-index: 1;
+}
+.doc-card-desc {
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 32px;
+  position: relative;
+  z-index: 1;
+}
+.doc-card-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--seeds-turquoise);
+  position: relative;
+  z-index: 1;
+}
+.doc-card-arrow::after {
+  content: "→";
+  transition: transform 0.3s;
+}
+.doc-card:hover .doc-card-arrow::after {
+  transform: translateX(6px);
+}
+
+/* === SYSTEM === */
+.system {
+  background: var(--seeds-indigo);
+}
+.system-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  margin-top: 48px;
+}
+.system-card {
+  padding: 40px 32px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.system-card-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--seeds-turquoise);
+  margin-bottom: 20px;
+}
+.system-card h3 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.system-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 20px;
+}
+.color-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+.color-swatch {
+  width: 32px; height: 32px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  flex-shrink: 0;
+}
+.color-name {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+.color-hex {
+  color: var(--seeds-turquoise);
+  font-size: 12px;
+}
+.font-sample {
+  font-size: 32px;
+  line-height: 1;
+  margin: 16px 0;
+}
+.font-sample.manrope { font-family: var(--font-display); font-weight: 700; }
+.font-sample.inter { font-family: var(--font-body); font-weight: 500; }
+.font-sample.mono { font-family: var(--font-mono); font-weight: 500; font-size: 24px; }
+
+/* === ASSETS GRID === */
+.assets {
+  background: var(--indigo-900);
+}
+.asset-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 48px;
+}
+.asset-card {
+  padding: 24px 20px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  transition: all 0.25s ease;
+  display: block;
+}
+.asset-card:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(79, 238, 210, 0.4);
+}
+.asset-card-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--seeds-turquoise);
+  color: var(--seeds-indigo);
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.asset-card-title {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.asset-card-desc {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.5;
+}
+
+/* === CTA === */
+.cta {
+  background:
+    radial-gradient(ellipse at center, rgba(79, 238, 210, 0.12), transparent 70%),
+    var(--indigo-950);
+  text-align: center;
+  padding: 160px 32px;
+}
+.cta-inner { max-width: 720px; margin: 0 auto; }
+.cta h2 {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 6vw, 72px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: 32px;
+}
+.cta h2 em {
+  font-style: italic;
+  color: var(--seeds-turquoise);
+  font-weight: 400;
+}
+.cta p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: 48px;
+}
+.cta-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 28px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  border-radius: 999px;
+  transition: all 0.25s ease;
+  border: 1px solid transparent;
+}
+.btn-primary {
+  background: var(--seeds-turquoise);
+  color: var(--seeds-indigo);
+}
+.btn-primary:hover {
+  background: var(--turquoise-200);
+  transform: translateY(-2px);
+}
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: var(--seeds-turquoise);
+}
+
+/* === FOOTER === */
+.footer {
+  padding: 48px 32px;
+  background: var(--indigo-950);
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 16px;
+}
+.footer-brand img { width: 28px; height: 28px; border-radius: 6px; }
+.footer-meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+@media (max-width: 768px) {
+  .section { padding: 80px 24px; }
+  .hero { padding: 48px 24px; }
+  .cta { padding: 100px 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ====== HERO ====== -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Brand Guidelines · v1.0 · 2026</div>
+    <h1>seeds<br><span class="turquoise">on Earth.</span></h1>
+    <p class="hero-tagline">
+      Pessoas são sementes. <em>Conectadas, florescem.</em>
+    </p>
+    <div class="hero-meta">
+      <span>Identidade visual oficial</span>
+      <span>Brand Book v1.0</span>
+      <span>2026</span>
+    </div>
+  </div>
+  <div class="hero-scroll">Explora →</div>
+</section>
+
+<!-- ====== DOCUMENTS ====== -->
+<section class="section documents" id="documents">
+  <div class="section-inner">
+    <div class="section-eyebrow">01 · Documentos</div>
+    <h2>O sistema visual completo.</h2>
+    <p class="section-lede">
+      Quatro documentos oficiais que definem como a marca Seeds se vê, soa e se aplica em qualquer contexto.
+    </p>
+
+    <div class="docs-grid">
+      <a href="brand/Brand%20Book.html" class="doc-card">
+        <div class="doc-card-num">01 · Documento principal</div>
+        <div class="doc-card-title">Brand Book</div>
+        <div class="doc-card-desc">
+          Manual completo de identidade visual: marca, logo, cor, tipografia, voz e aplicações práticas.
+        </div>
+        <div class="doc-card-arrow">Ler online</div>
+      </a>
+
+      <a href="Seeds%20Identity.html" class="doc-card">
+        <div class="doc-card-num">02 · Identidade</div>
+        <div class="doc-card-title">Seeds Identity</div>
+        <div class="doc-card-desc">
+          Apresentação visual da identidade com exemplos em uso real e mockups de aplicação.
+        </div>
+        <div class="doc-card-arrow">Ler online</div>
+      </a>
+
+      <a href="Logo%20Library.html" class="doc-card">
+        <div class="doc-card-num">03 · Logos</div>
+        <div class="doc-card-title">Logo Library</div>
+        <div class="doc-card-desc">
+          Biblioteca completa de versões e variantes do logo Seeds: vertical, horizontal, símbolo, cores.
+        </div>
+        <div class="doc-card-arrow">Ler online</div>
+      </a>
+
+      <a href="Seeds%20Banners.html" class="doc-card">
+        <div class="doc-card-num">04 · Banners</div>
+        <div class="doc-card-title">Seeds Banners</div>
+        <div class="doc-card-desc">
+          Banners e covers em vários formatos e proporções, prontos a usar em redes sociais e contextos digitais.
+        </div>
+        <div class="doc-card-arrow">Ler online</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====== SYSTEM (Cores + Tipografia) ====== -->
+<section class="section system" id="system">
+  <div class="section-inner">
+    <div class="section-eyebrow">02 · Sistema</div>
+    <h2>Cores e tipografia oficiais.</h2>
+    <p class="section-lede">
+      Os elementos fundamentais da identidade Seeds. Aplica sempre estes valores exatos em qualquer peça.
+    </p>
+
+    <div class="system-grid">
+
+      <!-- Cores -->
+      <div class="system-card">
+        <div class="system-card-label">Paleta principal</div>
+        <h3>Cor</h3>
+        <p>Indigo profundo como fundo. Turquesa vibrante como acento. Branco para clareza máxima.</p>
+
+        <div class="color-row">
+          <div class="color-swatch" style="background: var(--seeds-indigo);"></div>
+          <span class="color-name">Seeds Indigo</span>
+          <span class="color-hex">#353088</span>
+        </div>
+        <div class="color-row">
+          <div class="color-swatch" style="background: var(--seeds-turquoise);"></div>
+          <span class="color-name">Seeds Turquoise</span>
+          <span class="color-hex">#4FEED2</span>
+        </div>
+        <div class="color-row">
+          <div class="color-swatch" style="background: white;"></div>
+          <span class="color-name">Seeds White</span>
+          <span class="color-hex">#FFFFFF</span>
+        </div>
+      </div>
+
+      <!-- Manrope -->
+      <div class="system-card">
+        <div class="system-card-label">Display</div>
+        <h3>Manrope</h3>
+        <p>Geométrica humanista. Para titulagem, capas, headlines de impacto.</p>
+        <div class="font-sample manrope">Aa Bb Cc</div>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.55);">Pesos: 400 · 500 · 600 · 700 · 800</p>
+      </div>
+
+      <!-- Inter -->
+      <div class="system-card">
+        <div class="system-card-label">Body</div>
+        <h3>Inter</h3>
+        <p>Sans-serif geométrica. Para texto corrente, UI, documentos e formulários.</p>
+        <div class="font-sample inter">Aa Bb Cc</div>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.55);">Pesos: 400 · 500 · 600 · 700</p>
+      </div>
+
+      <!-- JetBrains Mono -->
+      <div class="system-card">
+        <div class="system-card-label">Mono</div>
+        <h3>JetBrains Mono</h3>
+        <p>Monospaced. Para código, dados técnicos, contextos de developer.</p>
+        <div class="font-sample mono">Aa Bb Cc</div>
+        <p style="font-size: 13px; color: rgba(255,255,255,0.55);">Pesos: 400 · 500 · 600</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====== ASSETS ====== -->
+<section class="section assets" id="assets">
+  <div class="section-inner">
+    <div class="section-eyebrow">03 · Assets</div>
+    <h2>Ficheiros prontos a usar.</h2>
+    <p class="section-lede">
+      Logos, banners, avatares, favicons e covers em todos os formatos e resoluções. Acede direto às pastas no GitHub ou no Google Drive.
+    </p>
+
+    <div class="asset-grid">
+
+      <a href="exports/logo/" class="asset-card">
+        <div class="asset-card-icon">PNG</div>
+        <div class="asset-card-title">Logos</div>
+        <div class="asset-card-desc">256, 512, 1024, 2048 — variantes em indigo, branco, transparente</div>
+      </a>
+
+      <a href="exports/banners/" class="asset-card">
+        <div class="asset-card-icon">3:1</div>
+        <div class="asset-card-title">Banners</div>
+        <div class="asset-card-desc">Proporções 3:1 e 4:1 em indigo, turquesa e branco</div>
+      </a>
+
+      <a href="exports/avatars/" class="asset-card">
+        <div class="asset-card-icon">◯</div>
+        <div class="asset-card-title">Avatares</div>
+        <div class="asset-card-desc">256, 512, 1024 px — para redes sociais e profile pictures</div>
+      </a>
+
+      <a href="exports/favicons/" class="asset-card">
+        <div class="asset-card-icon">◾</div>
+        <div class="asset-card-title">Favicons</div>
+        <div class="asset-card-desc">32, 64, 192, 512 px — para web e PWA</div>
+      </a>
+
+      <a href="exports/social/" class="asset-card">
+        <div class="asset-card-icon">⌘</div>
+        <div class="asset-card-title">Social Covers</div>
+        <div class="asset-card-desc">LinkedIn, Facebook, Twitter, YouTube, Open Graph</div>
+      </a>
+
+      <a href="brand/" class="asset-card">
+        <div class="asset-card-icon">SVG</div>
+        <div class="asset-card-title">Master files</div>
+        <div class="asset-card-desc">SVG vetorial + tokens.css + Brand Book HTML</div>
+      </a>
+
+      <a href="templates/" class="asset-card">
+        <div class="asset-card-icon">⊞</div>
+        <div class="asset-card-title">Templates</div>
+        <div class="asset-card-desc">Avatar, Business Card, Email Sig, Letterhead, Slides</div>
+      </a>
+
+      <a href="https://drive.google.com/drive/folders/1vi9KV085hB1oOr3NYynY1fmsMBLG4JmE?usp=sharing" class="asset-card" target="_blank" rel="noopener">
+        <div class="asset-card-icon">↗</div>
+        <div class="asset-card-title">Google Drive</div>
+        <div class="asset-card-desc">Pasta colaborativa com todos os ficheiros editáveis</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====== CTA ====== -->
+<section class="cta">
+  <div class="cta-inner">
+    <h2>Toda semente <em>encontra terra.</em></h2>
+    <p>
+      Para usar a marca Seeds em qualquer contexto, começa pelo Brand Book.
+      Para questões sobre identidade visual ou aplicações específicas, consulta a equipa.
+    </p>
+    <div class="cta-buttons">
+      <a href="brand/Brand%20Book.html" class="btn btn-primary">
+        Abrir Brand Book →
+      </a>
+      <a href="https://github.com/lefran-icloud/seeds-brand-assets" class="btn btn-secondary" target="_blank" rel="noopener">
+        Ver no GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="exports/avatars/avatar-indigo-512.png" alt="Seeds">
+      <span>seeds · brand assets</span>
+    </div>
+    <div class="footer-meta">
+      © 2026 Seeds Institute · v1.0
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
