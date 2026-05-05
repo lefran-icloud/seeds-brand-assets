@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Seeds — Brand Assets</title>
-<meta name="description" content="Brand assets oficiais do Seeds Institute. Manifesto, identidade visual, logos, cores, tipografia e templates.">
+<meta name="description" content="Plataforma curada de pessoas com propósito, conectando América e Europa em torno de valores partilhados. Brand Book v1.0.">
 
 <!-- Open Graph / Social media preview -->
-<meta property="og:title" content="Seeds — Brand Assets">
-<meta property="og:description" content="Pessoas são sementes. Conectadas, florescem.">
+<meta property="og:title" content="Seeds — Pessoas são sementes. Conectadas, florescem.">
+<meta property="og:description" content="Plataforma curada de pessoas com propósito — América ↔ Europa, quatro idiomas, valores partilhados.">
 <meta property="og:image" content="https://raw.githubusercontent.com/lefran-icloud/seeds-brand-assets/main/exports/social/og-image-1200x630.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lefran-icloud.github.io/seeds-brand-assets/">
@@ -231,6 +231,85 @@ a { color: inherit; text-decoration: none; }
   max-width: 720px;
   color: rgba(255, 255, 255, 0.8);
   margin-bottom: 64px;
+}
+
+/* === ABOUT === */
+.about {
+  background: var(--seeds-indigo);
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  margin-top: 64px;
+  margin-bottom: 96px;
+}
+.about-block {
+  padding-left: 24px;
+  border-left: 2px solid var(--seeds-turquoise);
+}
+.about-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--seeds-turquoise);
+  margin-bottom: 16px;
+}
+.about-text {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.values-block {
+  padding-top: 64px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+.values-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--seeds-turquoise);
+  margin-bottom: 32px;
+}
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+.value-card {
+  padding: 32px 24px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  transition: all 0.3s;
+}
+.value-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(79, 238, 210, 0.3);
+  transform: translateY(-2px);
+}
+.value-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: var(--seeds-turquoise);
+  margin-bottom: 16px;
+}
+.value-name {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.value-desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.7);
 }
 
 /* === DOCUMENTS === */
@@ -546,12 +625,75 @@ a { color: inherit; text-decoration: none; }
       Pessoas são sementes. <em>Conectadas, florescem.</em>
     </p>
     <div class="hero-meta">
-      <span>Identidade visual oficial</span>
-      <span>Brand Book v1.0</span>
-      <span>2026</span>
+      <span>América ↔ Europa</span>
+      <span>Quatro idiomas</span>
+      <span>Propósito partilhado</span>
     </div>
   </div>
   <div class="hero-scroll">Explora →</div>
+</section>
+
+<!-- ====== ABOUT (Missão, Visão, Valores) ====== -->
+<section class="section about" id="about">
+  <div class="section-inner">
+    <div class="section-eyebrow">00 · Quem somos</div>
+    <h2>Uma plataforma curada de pessoas com propósito.</h2>
+
+    <div class="about-grid">
+
+      <div class="about-block">
+        <div class="about-label">Missão</div>
+        <p class="about-text">Conectar pessoas com propósito ao redor do mundo, para que cresçam, multipliquem e deixem fruto duradouro.</p>
+      </div>
+
+      <div class="about-block">
+        <div class="about-label">Visão</div>
+        <p class="about-text">Um mundo onde nenhuma boa ideia fica isolada — onde toda semente encontra terra fértil, e onde propósito partilhado atravessa fronteiras.</p>
+      </div>
+
+      <div class="about-block">
+        <div class="about-label">Posicionamento</div>
+        <p class="about-text">Hub bidirecional entre América e Europa, com plataforma quadrilíngue (PT-PT, PT-BR, ES, EN). Portugal como sede operacional e ponte natural.</p>
+      </div>
+
+    </div>
+
+    <div class="values-block">
+      <div class="values-label">Os seis valores Seeds</div>
+      <div class="values-grid">
+        <div class="value-card">
+          <div class="value-num">01</div>
+          <div class="value-name">Conexão genuína</div>
+          <div class="value-desc">Relações reais sobre transações. Pessoas antes de plataformas.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-num">02</div>
+          <div class="value-name">Crescimento mútuo</div>
+          <div class="value-desc">Quando uns crescem, todos crescem. Generosidade radical.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-num">03</div>
+          <div class="value-name">Diversidade como força</div>
+          <div class="value-desc">Valores partilhados, perspetivas diversas. Comunhão sem uniformidade.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-num">04</div>
+          <div class="value-name">Excelência com propósito</div>
+          <div class="value-desc">A qualidade do trabalho honra aquilo que servimos.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-num">05</div>
+          <div class="value-name">Verdade e transparência</div>
+          <div class="value-desc">Confiança verificável. Decisões claras. Comunicação direta.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-num">06</div>
+          <div class="value-name">Visão global, ação local</div>
+          <div class="value-desc">Pensamento internacional, execução enraizada onde estamos.</div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <!-- ====== DOCUMENTS ====== -->
