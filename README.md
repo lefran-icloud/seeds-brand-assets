@@ -1,2 +1,2 @@
 # seeds-brand-assets
-Seeds Institute — Brand Assets v1.0
+Seeds Institute — Brand Assets v1.1
