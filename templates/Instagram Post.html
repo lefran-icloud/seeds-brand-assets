@@ -11,12 +11,14 @@
     display: grid; grid-template-columns: repeat(3, 1fr);
     gap: 32px; max-width: 1200px; margin: 0 auto;
   }
+  /* cqw = 1% da largura do post: o texto acompanha o tamanho da peça */
+  .grid > div { container-type: inline-size; }
   .post {
     aspect-ratio: 1 / 1;
     border-radius: 12px; overflow: hidden;
     box-shadow: var(--shadow-md);
     display: flex; flex-direction: column;
-    padding: 48px;
+    padding: 12.7cqw;
     position: relative;
     color: white;
   }
@@ -29,8 +31,10 @@
   .post .body { flex: 1; display: flex; align-items: center; }
   .post .quote-text {
     font-family: var(--font-display); font-weight: 800;
-    font-size: 56px; letter-spacing: -0.03em; line-height: 0.95;
+    font-size: 14.8cqw; letter-spacing: -0.03em; line-height: 0.95;
+    white-space: nowrap;
   }
+  .post .quote-text.long { font-size: 9.8cqw; line-height: 1.05; }
   .post .footer {
     font-family: var(--font-mono); font-size: 13px;
     opacity: 0.7;
@@ -82,7 +86,7 @@
       <div class="post turquoise">
         <div class="branding" style="color:var(--indigo-700);"><img src="../brand/symbol-indigo.png" alt=""> seeds</div>
         <div class="body">
-          <div class="quote-text">Sozinhos somos<br>sementes.<br>Juntos, somos<br>um campo.</div>
+          <div class="quote-text long">Sozinhos somos<br>sementes.<br>Juntos, somos<br>um campo.</div>
         </div>
         <div class="footer" style="color:var(--indigo-700);">— Seeds</div>
       </div>
@@ -93,7 +97,7 @@
       <div class="post dark">
         <div class="branding"><img src="../brand/symbol-turquoise.png" alt=""> seeds</div>
         <div class="body">
-          <div class="quote-text">Boas ideias<br>precisam de<br><span>boas pessoas.</span></div>
+          <div class="quote-text long">Boas ideias<br>precisam de<br><span>boas pessoas.</span></div>
         </div>
         <div class="footer">@seedsonearth</div>
       </div>
@@ -104,7 +108,7 @@
       <div class="post white">
         <div class="branding" style="color:var(--neutral-500);"><img src="../brand/symbol-indigo.png" alt=""> seeds</div>
         <div class="body">
-          <div class="quote-text">Encontre<br>quem faz seu<br><span>próximo passo</span><br>fazer sentido.</div>
+          <div class="quote-text long">Encontre<br>quem faz seu<br><span>próximo passo</span><br>fazer sentido.</div>
         </div>
         <div class="footer" style="color:var(--neutral-500);">seedsinstitute.eu</div>
       </div>
